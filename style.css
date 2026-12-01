@@ -1,0 +1,51 @@
+/* --- Default classes --- */
+
+.hatter{
+    background-color: #7E5FA8;
+}
+
+.foszoveg{
+    font-size: 40px;
+    font-family: "Brush Script MT", Arial, sans-serif;
+}
+
+.sotetlila{
+    background-color: #6a4f91;
+}
+
+.linkek{
+    color:black;
+    font-size: 20px;
+    font-family: "Brush Script MT", Arial, sans-serif;
+}
+
+.kep{
+    border: 5px solid #543e73;
+}
+
+.frissites{
+    font-size: 11px;
+    font-family: "Courier New", Arial, sans-serif;
+}
+
+/* --- index.html --- */
+
+#idezet{
+    font-size: 20px;
+    background-color: #6a4f91;
+    font-family: "Courier New", Arial, sans-serif;
+}
+
+#kovessminket{
+    font-size: 20px;
+    font-family: "Brush Script MT", Arial, sans-serif;
+}
+
+/* --- Schedule.html --- */
+
+
+
+/* --- Merch.html --- */
+
+
+
